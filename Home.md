@@ -2,7 +2,7 @@ Good morning, and thanks again for not being a jerk even though we had a huge mi
 
 I'm going to attempt to summarize my positions as it relates to this thread here:
 
-- I am not sure if Leonardi's predictions about how dire covid is likely be on an individual and population level as the decades pass with our current mitigation strategies are correct. I have no reason to believe he's certainly incorrect, though, so I am making my risk-based decisions with the assumption that he might. 
+- I am not sure if Leonardi's predictions about how dire covid is likely be on an individual and population level as the decades pass with our current mitigation strategies are correct. I have no reason to believe he's certainly incorrect, though, so I am making my risk-based decisions with the assumption that he might be correct. 
 
 - I do believe Leonardi's predictions on the mechanics of immune dysregulation have been shown to be correct. I am specifically referring to the mechanics described in these papers:
 
