@@ -1,0 +1,57 @@
+Good morning, and thanks again for not being a jerk even though we had a huge miscommunication caused at least in part by my uncareful linking strategy. 
+
+I'm going to attempt to summarize my positions as it relates to this thread here:
+
+- I am not sure if Leonardi's predictions about how dire covid is likely be on an individual and population level as the decades pass with our current mitigation strategies are correct. I have no reason to believe he's certainly incorrect, though, so I am making my risk-based decisions with the assumption that he might. 
+
+- I do believe Leonardi's predictions on the mechanics of immune dysregulation have been shown to be correct. I am specifically referring to the mechanics described in these papers:
+
+https://www.frontiersin.org/articles/10.3389/fimmu.2020.600405/full (1)
+and
+https://www.mdpi.com/2076-0817/10/10/1267 (2)
+and https://www.frontiersin.org/articles/10.3389/fimmu.2022.853606/full (3)
+
+
+  -- I specifically believe these predictions are correct because some of the "one off" studies that I linked at the beginning of this thread and that he linked in his thread (like the fungal one here that you called out: https://www.frontiersin.org/articles/10.3389/fimmu.2021.640644/full) appear to me to provide some early clinical evidence of these mechanics actually happening in real life. 
+
+
+  -- I am aware that the studies demonstrating this so far do not contain large samples of healthy, vaccinated patients with mild illness. From my understanding of his writings between 2020 (when he began writing about the immune system effects) and now, this is exactly expected if he is correct on the mechanics. It is not surprising that it took more than 3 years to get ANY clinical data that clearly demonstrates that this is happening, and it is not surprising that it would take much longer than 3 years to get clinical data that represents the full healthy population. This is exactly why it is so important, in my opinion, to use the best available "guesses" based on mechanical understandings by experts in the absense of conclusive clinical or outcome data, since we have to decide how to mitigate risk now even though we won't know for sure how much risk we're actually facing with different mitigation strategies until later.  
+
+  -- He has been specifically warning since 2020 that looking at deaths and hospitalizations as the only outcomes are going to cause us to miss very important things  because the risks of long covid do not go away with repeated asymptomatic infections: "Focusing on hospitalizations and deaths as the only outcomes is short-sighted." (2) 
+
+  -- Furthermore, he specifically said in 2020 that he thought the best place to search for evidence of these mechanics was going to be in patients who were already critically ill: "Whether CD95-mediated death and/or differentiation is pathogenic can be tested in murine models of severe/lethal Covid-19, like the K18 hACE2 model" (2). 
+
+  --He never said this was going to happen to everyone on every infection, he said specifically the opposite. " There is a dire need to explain the wide gamut of immune dysfunction in Covid-19 between mild and severe disease (35). Here, we incorporate a major correlation of Covid-1 severity; the proportion of CD8+ naïve T cells (12, 23, 36). As described by Moderbacher, et al., a higher proportion of these cells is protective in Covid-19. Indeed, much of the pathology in Covid-19 is T cell driven, and it would be useful to incorporate these observations into a system/model that reconciles them. We previously described how Tn and Tscm can act as ‘sinks’ for a differentiation and death signal (12, 37). de Candia et al. proposed that naive repertoires exert better control by virtue of greater TCR repertoire diversity which historically is associated with lower CD4 and CD8 T cell activation (38). however no model reconciles 1) the low Case Fatality Rate (CFR) seen in children (24, 25); 2) the high CFR seen in the elderly (39); 3) cases of more severe reinfection (40); 4) the efficacy of steroids, which cause a rapid reduction in CD8+ T-cells, and suppress Fas and FasL in T-cells (41–45); 5) the efficacy of anti GM-CSF (46, 47), which downregulates Fas expression on T-cells (48); and the high degree of Fas-mediated T cell apoptosis which characterizes severe Covid-19 (28)." (1)
+
+  -- Many of the arguments that I see calling him a crank, including the ones you were making that I think misrepresented him, involve creating strawmen that he is making wild baseless claims that he is not making. In his other 2020 opinion piece, published in 2021, he says the following about the topic of how long immune system damage will last and why he thinks it is still important even if it is only observed to persist during and fairly shortly after the acute phase for a single infection:
+
+  "SARS-CoV-2 causes profound immune dysregulation during acute infection." (2)
+
+  "The longer-term impacts on the immune system are yet unknown, but particularly in light of possible viral/antigenic persistence and the potential for reinfection, we should be concerned about the risk of lasting immune dysfunction and damage." (2)
+
+  
+
+  --- I also think it's worth noting that in his original open letter (https://mobile.twitter.com/fitterhappierAJ/status/1327406469252313094) he said that he believed the vaccine would prevent immune system damage. He was wrong about that and he admits it. He also says towards the end that if the vaccine only makes the disease course lighter but doesn't stop transmission (which is as far as I can tell what happened) that it would be worth considering long-term transmission mitigation strategies above and beyond vaccination (such as a "more virtually delivered cirriculum" and "work enviornment"). I believe this particular set of statements provides some context for the derision -- he almost immediately got lumped in with some people saying some very disingenuous things in support of lockdowns and "zero-covid", as well as attacked by people who were acting in good faith but put much credibility at stake by assuring people that there was no chance that there would be reason to consider permanantly changing our existing patterns of always mandatory in-person education and work. 
+
+  == The above is my attempt at pulling some of the points out of Leonardi's writings that I think are important to why I'm so confused about in relation to the arguments I see about him being a "crank". 
+
+  == The below is an attempt to restate the less objective, risk evaluations and benefits of his approach to messaging I have implied but not explicitly stated:
+  -   I do not personally support government mandated lockdowns. I do really want much clearer messaging that does not downplay risks that aren't yet proven, so people can voluntarily mitigate the full scope of potentital risks. I want parents, college students, employes, managers to be able to make informed decisions (and requests to their school administrators, bosses, HR departments, and local governments) about what they think is safe for their kids. I don't think every kid being homeschooled is "fine" or that all medical appointments should be telehealth, my interest is in making things like classes, doctors visits, and extracirricular activites that do have to be in person safer for everyone present.
+
+   -- He has not been igoring the questions about whether this is just a marker of servere disesase you seem to be implying I and he aren't aware of: "A key question is whether the lymphopenia is a mere marker of worsening disease or is a mechanistic component where intervention could influence outcomes." (1)
+
+  -- I do think there is a very good chance that many, many kids are going to have tragic outcomes (same for adults I know who work in offices or restraunts, not to mention the older adults I know who are already dead or seriously disabled following a Covid infection) if they continue getting re-infected with lessening mitigation stratgies like what appears to be happening. I don't think this is gauranteed, but I also don't think this would be gauranteed not to happen even if every single mechanic AJ proposed is wrong. 
+
+  -- Personally, I have chosen to be as safe as I possibly can, to protect myself and be available to support some vulnerable family without major risk of infecting them. If it weren't for AJ, neither myself nor that vulnerable family member would have had any entrypoint to understanding why these people (like AJ) who appeared to be genuine and qualified were saying the dire things they were saying, and why many other people who appeared to be genuine and qualified were calling people like AJ cranks and charlatans. It specifically gave a vulnerable family member the confidence to really change his working enviornment to be almost totally in-person-optional, even though he got some pushback and his coworkers thought he was totally insane and hysterical. Same deal for me really even though I'm not so vulnerable, everybody thought and still thinks I was super weird. But it turned out fine, most people but not everybody thinks we're weird still but he is almost never exposed to covid, still has a healthy social life, and changing to mostly remote did not cause any problems. 
+
+  On top of that, he has heard from some of the people he employs, in private, that they really really appreciate the fact that every room in the workplace has a hepa filter, windows are generally kept open when weather permits, and the organizational policies have shifted to not require anyone to be in person when it's not necessary for serving a client (though clients are not required to be in person ever either) and make it very very easy to go remote at the drop of a hat if ill or exposed. I have also never had symptomatic covid, never tested positive, and can live a totally happy life with minimal exposure, other than being sad when I hear about friends and others getting sick. 
+
+  In conclusion, I don't think AJ is a crank even if AJ is not entirely 100% correct about everything he's said. Despite the fact he's kind of caustic, and even if he gets the mechanics wrong, he was one of the earliest voices making a clear argument about exactly WHY he thought the most dangerous parts of covid could take many years to be observed in hospitalization, death, and clinical outcome data yet still be causing damage right now that we could avoid just by making decisions with that possibility in mind. And he did it in both very technical terms and unrestrained laymans terms, provided sources, and did not back down when challenged unless they actually proved him wrong.  
+
+  For these reasons, I think AJ has done a tremendous service to me and my family by so clearly stating his beliefs and vigorously defending them in light of new information for years, including admitting when he was wrong or he misunderstood something. If he is correct, he will have saved everyone who listened to him from all the consequences of each infection they avoid by being more careful than they might have otherwise been. If he is incorrect, he will have made some people already inclined to be cautious a little bit more cautious, and his career will be tanked. 
+
+  That said, I still really want to know if he's incorrect (or if he's a correct crank and there are better sources to follow!) because that'll be one less thing to keep following to see if my risk evaluations are overcautious. 
+
+
+
+
