@@ -1,6 +1,6 @@
-Good morning, and thanks again for not being a jerk even though we had a huge miscommunication caused at least in part by my uncareful linking strategy. 
+I initially wrote this as a summary of my arguments for why I personally take AJ Leonardi's writings and warnings into account in my risk evaluations, and why I do not think he is a crank. I wrote this after an extended reddit argument that began when I linked to a piece of Leonardi's writing and someone responded saying he was "uncontroversially a crank". The person arguing with me was wildly misrepresenting what I said, and I believe fundamentally misrepresenting AJs statements. 
 
-I'm going to attempt to summarize my positions as it relates to this thread here:
+My actual positions are as follows:
 
 - I am not sure if Leonardi's predictions about how dire covid is likely be on an individual and population level as the decades pass with our current mitigation strategies are correct. I have no reason to believe he's certainly incorrect, though, so I am making my risk-based decisions with the assumption that he might be correct. 
 
@@ -12,8 +12,7 @@ https://www.mdpi.com/2076-0817/10/10/1267 (2)
 and https://www.frontiersin.org/articles/10.3389/fimmu.2022.853606/full (3)
 
 
-  -- I specifically believe these predictions are correct because some of the "one off" studies that I linked at the beginning of this thread and that he linked in his thread (like the fungal one here that you called out: https://www.frontiersin.org/articles/10.3389/fimmu.2021.640644/full) appear to me to provide some early clinical evidence of these mechanics actually happening in real life. 
-
+  -- I specifically believe these predictions are correct because some of the "one off" studies that AJ frequently links (like the fungal one here that you called out: https://www.frontiersin.org/articles/10.3389/fimmu.2021.640644/full) appear to me to provide some early clinical evidence of these mechanics actually happening in real life. 
 
   -- I am aware that the studies demonstrating this so far do not contain large samples of healthy, vaccinated patients with mild illness. From my understanding of his writings between 2020 (when he began writing about the immune system effects) and now, this is exactly expected if he is correct on the mechanics. It is not surprising that it took years to get ANY clinical data that clearly demonstrates that this is happening, and it is not surprising that it would take more years to get clinical data that represents the full healthy population. This is exactly why it is so important, in my opinion, to use the best available "guesses" based on mechanical understandings by experts in the absense of conclusive clinical or outcome data, since we have to decide how to mitigate risk now even though we won't know for sure how much risk we're actually facing with different mitigation strategies until later.  
 
